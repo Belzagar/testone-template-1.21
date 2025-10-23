@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "testone",
+	"version": "${version}",
+	"name": "TestOne",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/testone/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.aube.tutorialmod.TestOne"
+		],
+		"fabric-datagen": [
+			"net.aube.tutorialmod.TestOneDataGenerator"
+		],
+      "client": [
+        "net.aube.tutorialmod.TutorialModClient"
+      ]
+	},
+	"mixins": [
+		"testone.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
